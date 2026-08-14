@@ -6,6 +6,15 @@ tabiori saves travel planning as shareable trip plans ("travel itinerary booklet
 
 ## インストール / Installation
 
+This repository is the public plugin root for Claude Code plugin review.
+When submitting it to the Claude plugin form, use:
+
+- Plugin link: `https://github.com/gotaru-com/tabiori-claude-plugin`
+- Repository path: leave blank
+- Plugin homepage: `https://mcp.tabiori.com/editor/docs`
+
+After the plugin is approved for the community marketplace, users can install it with:
+
 ```bash
 /plugin marketplace add anthropics/claude-plugins-community
 /plugin install tabiori@claude-community

@@ -8,6 +8,8 @@
     "url": "https://tabiori.com"
   },
   "homepage": "https://mcp.tabiori.com/editor/docs",
+  "repository": "https://github.com/gotaru-com/tabiori-claude-plugin",
+  "license": "MIT",
   "keywords": [
     "travel",
     "trip-planning",
