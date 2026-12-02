@@ -1,7 +1,7 @@
 {
   "name": "tabiori",
   "description": "Create and update tabiori travel plans (旅のしおり) from Claude conversations. Build itineraries, schedules, checklists, notes, and sharing links that are saved to your tabiori account.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "Gotaru Co., Ltd.",
     "email": "info@tabiori.com",
@@ -16,5 +16,7 @@
     "itinerary",
     "japan",
     "mcp"
-  ]
+  ],
+  "privacyPolicyUrl": "https://tabiori.com/privacypolicy/",
+  "icon": "./.claude-plugin/icon.png"
 }
