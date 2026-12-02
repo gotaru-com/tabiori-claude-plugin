@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tabiori": {
+      "type": "http",
+      "url": "https://mcp.tabiori.com/editor"
+    }
+  }
+}
